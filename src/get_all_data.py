@@ -20,7 +20,7 @@ for year in range(2025, THIS_YEAR):
     for day in range(1, 13):
         ALL_DAYS.append((year, day))
 if THIS_MONTH == 12:
-    for day in range(1, min(TODAY, 25) + 1):
+    for day in range(1, min(TODAY, 12) + 1):
         ALL_DAYS.append((THIS_YEAR, day))
 
 
